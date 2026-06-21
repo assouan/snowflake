@@ -6,4 +6,10 @@ Snowflake identifier generator for the A PHP libraries.
 composer require assouan/snowflake
 ```
 
-Requires PHP 8.4 or later.
+```php
+use A\Snowflake\Snowflake;
+
+$id = Snowflake::generate();
+```
+
+Requires PHP 8.5 or later.

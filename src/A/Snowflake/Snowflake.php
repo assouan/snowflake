@@ -2,7 +2,12 @@
 
 declare(strict_types=1);
 
-namespace A;
+namespace A\Snowflake;
+
+use A\Time;
+use A\Timer;
+
+use function A\asleep;
 
 /**
  * 64-bit unique identifier generator.

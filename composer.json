@@ -10,7 +10,12 @@
     },
     "autoload": {
         "psr-4": {
-            "A\\": "src/A/"
+            "A\\Snowflake\\": "src/A/Snowflake/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-main": "0.1.x-dev"
         }
     }
 }
